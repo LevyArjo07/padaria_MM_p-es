@@ -596,6 +596,9 @@ body{
                             }
                         }
                     }
+                    &.slider{
+                        display: none;
+                    }
                 }
             }
             &.section-about-us{
@@ -977,13 +980,12 @@ body{
                     }
                     .section-home-img{
                         top: 7vw;
-
                         width: 120vw;
                         height: 45rem;
                     }
                 }
                 &.section-products{
-                   margin-bottom: 90vw;
+                   margin-bottom: 0vw;
                     .sub-section-box{
                         .sub-section-containers{
                             &.text{
@@ -1003,6 +1005,7 @@ body{
 
                         }
                         &.caroseul{
+                            display: none;
                             top: 150vw;
                             .sub-section-product-carrosel{
                                  .product-carrosel-group{
@@ -1044,6 +1047,89 @@ body{
                                     }
                                     }
                                  }
+                            }
+                        }
+                        &.slider{
+                            display: block;
+                            .content-slider{
+                                margin-top: 150vw;
+                                height: auto;
+                                width: 100%;
+                                display: flex;
+                                flex-wrap: wrap;
+
+                                text-align: center;
+                                justify-content: center;
+                                align-items: center;
+
+                                gap: 10vw;
+
+                                padding: 2rem 0rem;
+                                .carrosel-card{
+                                    width: 20rem;
+                                    height: 25rem;
+                                    border-radius: 1rem;
+                                    margin: 1rem;
+
+                                    animation: card 2s ease-in-out infinite alternate;
+                                    transition: all 0.3s ease;
+                                    opacity: 1;
+
+                                    background-color: #f4a361ab;
+                                    box-shadow: 0px 0px 5px #f4a261;
+                                    color: var(--marrom);
+                                    backdrop-filter: blur(10px);
+
+                                    display: flex;
+                                    flex-direction: column;
+                                    text-align: center;
+                                    align-items: center;
+                                    gap: 5vw;
+                                    img{
+                                        border-radius: 1rem 1rem 0 0;
+                                        width: 100%;
+                                        object-fit: cover;
+                                        height: 8em;
+                                    }
+                                    .priceText{
+                                        padding: .3rem 1rem;
+                                         h5{
+                                            letter-spacing: 2px;
+                                            font-size: 1.2rem;                                         
+                                        }
+                                        p{
+                                            text-align: justify;
+                                            letter-spacing: 1.2px;
+                                            margin: 1rem 0;
+                                        &.price{
+                                            height: auto;
+                                            font-size: 1.5rem;
+                                            text-align: left;
+                                            justify-content: start;
+                                            align-items: start;
+                                            font-weight: 800;
+                                            color: var(--creme);
+                                        }
+                                    }
+                                }
+                                &:hover{
+                                    transform: translateY(5px) scale(1.1);
+                                    height: 25.5rem;
+                                    
+                                }
+                            }
+                            &::before{
+                                content: "";
+                                position: absolute;
+                                inset: 0; /* Faz ocupar 100% da div */
+                                background-image: url(components/image/mohamed-hassouna-N4gtuEZ5gWc-unsplash.jpg);
+                                background-color: var(--terra);
+                                background-blend-mode: multiply;
+                                background-size: cover;
+                                filter: blur(10px);
+                                margin: 0rem -10rem;
+                                transform: scale(1);
+                                z-index: -1; /* Joga a imagem para trás do conteúdo */
                             }
                         }
                     }
@@ -1133,12 +1219,6 @@ body{
         }
 }
 }
-@supports (-webkit-touch-callout: none) {
-    @media (max-width: 480px) {
-        .product-carrosel-group {
-            padding-right: 117em;
-        }
-    }
 }
 @keyframes spin{
     from{
@@ -1164,4 +1244,19 @@ body{
   100% {
     border-radius: 55% 45% 65% 35% / 40% 50% 50% 60%;
   }
+}
+
+@keyframes card {
+    0%{
+        opacity: 1;
+        background-color: #f4a361ab;
+        box-shadow: 0px 0px 5px #f4a261;
+    }
+    100%{
+        opacity: 0.9;
+        background-color: #7a3e1e;
+        background-color: 0px 0px 10px #7a3e1e;
+
+       color: #f4a261;
+    }
 }
