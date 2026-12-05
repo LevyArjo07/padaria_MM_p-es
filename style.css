@@ -1133,6 +1133,13 @@ body{
         }
 }
 }
+@supports (-webkit-touch-callout: none) {
+    @media (max-width: 480px) {
+        .product-carrosel-group {
+            padding-right: 117em;
+        }
+    }
+}
 @keyframes spin{
     from{
         translate: 0;
