@@ -1134,12 +1134,13 @@ body{
                         }
                     }
                 }
+                }
                 &.section-about-us{
                     .content-sub-section{
                         .sub-section{
                             &.text{
                                 p{
-                                    font-size: 0.8rem;
+                                    font-size: .8rem;
                                 }
                                 button{
                                     p{
@@ -1153,7 +1154,7 @@ body{
                             &.image{
                                 transform: scale(1.08);
                                 img{
-                                    transform: scale(1.09);
+                                    transform: scale(1.05);
                                 }
                             }
                         }
@@ -1209,15 +1210,14 @@ body{
                     }
                    }
                 }
-        }
-        
+                }
+            }
         }
         footer{
             .sub-section{
                 font-size: 1.85vw;
             }
         }
-}
 }
 }
 @keyframes spin{
