@@ -57,10 +57,10 @@ body{
                     text-align: center;
                     gap: 10px;
                     img{
-                        width: 10vw;
+                        max-width: 7vw;
                     }
                     p{
-                      font-size: 1.75rem;  
+                      font-size: min(1.65rem);  
                       letter-spacing: 1px;
                     }
                 }
@@ -70,14 +70,14 @@ body{
                         img{
                             position: absolute;
                             right: 1.5rem;
-                            width: 8vw;
+                            max-width: 6vw;
                             transition: all 0.5s ease;
                             &#close{
-                                top: 5px;
+                                top: 4px;
                                 right: 1.5rem;
 
-                                width: 7vw;
-                                height: 7vw;
+                                max-width: 6vw;
+                                max-height: 5vw;
                                 opacity: 0;
                                 pointer-events: none;
                             }
@@ -102,12 +102,12 @@ body{
                         display: flex;
                         flex-direction: column;
                         padding: 1rem 2rem;
-                        gap: 1vw;
+                        gap: max(18px);
                         transition: all 0.5s ease;
                         opacity: 0;
                         
 
-                        top: 55px;
+                        top: 45px;
                         right: -100vw;
                         position: absolute;
                         width:  102vw;
@@ -200,7 +200,7 @@ body{
         margin: 1rem;
         section{
             &.container-section-home{
-                margin-bottom: 37.5rem;
+                margin-bottom: 20rem;
                 display: flex;
                 flex-direction: row;
                 position: relative;
@@ -220,7 +220,7 @@ body{
                         gap: 30px;
                         
                         &.text{
-                            padding-right: 7rem;
+                            padding-right: clamp(7rem, 7rem, 10rem);
                             letter-spacing: 1px;
                             line-height: 2.5rem;
                             span{
@@ -293,12 +293,13 @@ body{
                 }
                 .section-home-img{
                     position: absolute;
-                    width: 93vw;
+                    width: 100vw;
+                    max-width: 510px;
                     height: 20rem;
-                   /* border: 1px solid blue;*/
+                   
 
                     top: -10px;
-                    left: 30vw;
+                    left: 40vw;
                     .sub-section.img{
                         display: flex;
                         align-items: center;
@@ -312,12 +313,12 @@ body{
                 }
             }
             &.section-products{
-                margin-bottom: 220vw;
+                margin-bottom: max(667px);
                 display: flex;
                 flex-direction: column;
                 .sub-section-box{
                     position: relative;
-                    margin: 20rem 0;
+                    margin: 20rem 0 0;
                     gap: 1rem;
                     .sub-section-containers{
                         position: absolute;
@@ -325,7 +326,8 @@ body{
                         &.image{
                             /*border: 1px solid red;*/
                             width: 155vw;
-                            left: -31vw;
+                            max-width: 950px;
+                            left: -13vw;
                             height: 100%;
                             img{
                                 width: 100%;
@@ -339,16 +341,16 @@ body{
                             box-shadow: 0px -2px 3px var(--creme);
                             border-radius: 1rem;
                             padding: 1rem;
-                            padding-left: 1rem;
+                            padding-left: 2rem;
 
                             width: 100vw;
                             height: auto;
-                            top: 90vw;
+                            top: max(500px);
                             left: -4vw;
 
                             display: flex;
                             flex-direction: column;
-                            gap: 10vw;
+                            gap: max(45px);
                             line-height: 1.6rem;
                             span{
                                 display: flex;
@@ -440,6 +442,7 @@ body{
                                                 justify-content: center;
                                                 margin: auto;
                                                 width: 50%;
+                                                width: 70px;
 
                                                 transition: all 0.5s ease;
                                                 border-radius: 50%;
@@ -466,6 +469,7 @@ body{
                                                 text-align: center;
                                                 padding-right: 0;
                                                 color: var(--marrom);
+                                                font-size: 2.5vw;
                                             }
                                         }
                                     }
@@ -475,7 +479,7 @@ body{
                     }
                     &.caroseul{
                         margin: 20rem -2rem;
-                        top: 110vw;
+                        top: max(890px);
                         h2{
                             color: var(--terra);
                             padding-left: 2rem;
@@ -604,7 +608,7 @@ body{
                 border-radius: 1rem;
                 background-color: var(--dourado);
                 box-shadow: 0px 0px 10px rgba(122, 62, 30, 0.553);
-                width: 92vw;
+                width: 95vw;
 
                 display: flex;
                 flex-direction: column;
@@ -849,7 +853,7 @@ body{
 
         color: var(--creme);
         .sub-section{
-            font-size: 1.5vw;
+            font-size: 2vw;
             padding: 1rem;
             .container{
                 border-left: 1px solid rgba(215, 184, 153, 0.5);
@@ -858,7 +862,8 @@ body{
                 flex-direction: column;
                 gap: 14px;
 
-                padding: .5rem;
+                padding: clamp(.5rem, 1rem, 1.5rem);
+                
                 font-weight: 600;
                 ul{
                     display: flex;
@@ -874,8 +879,8 @@ body{
                         width: 18vw;
                         gap: 5px;
                         img{
-                            width: 1.75vw;
-                            height: 1.75vw;
+                            width: 2vw;
+                            height: 2vw;
                         }
                     }
                 }
@@ -952,7 +957,7 @@ body{
         main{
             section{
                 &.container-section-home{
-                    margin-bottom: 120vw;
+                    margin-bottom: 100vw;
                     .section-home{
                         width: 100vw;
                         .sub-section{
@@ -978,13 +983,12 @@ body{
                         }
                     }
                     .section-home-img{
-                        top: 7vw;
-                        width: 120vw;
-                        height: 45rem;
+                        top: clamp(3vw, 5vw, 7vw);
+                        width: clamp(100vw, 110vw, 120vw);
                     }
                 }
                 &.section-products{
-                   margin-bottom: 0vw;
+                   margin-bottom: 120vw;
                     .sub-section-box{
                         .sub-section-containers{
                             &.text{
@@ -1051,7 +1055,7 @@ body{
                         &.slider{
                             display: block;
                             .content-slider{
-                                margin-top: 150vw;
+                                margin-top: 250vw;
                                 height: auto;
                                 width: 100%;
                                 display: flex;
@@ -1124,11 +1128,19 @@ body{
                                 position: absolute;
                                 inset: 0; /* Faz ocupar 100% da div */
                                 background-image: url(components/image/mohamed-hassouna-N4gtuEZ5gWc-unsplash.jpg);
-                                mask-image: linear-gradient(to bottom, black 100%, transparent 700%);
+                               
+                                mask-image: linear-gradient(
+                                    to bottom,
+                                    transparent 0%,
+                                    black 10%,
+                                    black 120%,
+                                    transparent 100%
+                                );
+
                                 background-color: #3e1f0f;
                                 background-blend-mode: multiply;
                                 background-size: cover;
-                                filter: blur(10px);
+                                filter: blur(5px);
                                 margin: 0rem -10rem;
                                 transform: scale(1);
                                 z-index: -1; /* Joga a imagem para trás do conteúdo */
@@ -1217,8 +1229,21 @@ body{
         }
         footer{
             .sub-section{
-                font-size: 1.85vw;
+                font-size: clamp(1vw, 1vw, 1vw);
             }
+        }
+    }
+}
+@media (min-width: 800px) {
+    body{
+        header{
+
+        }
+        main{
+
+        }
+        footer{
+
         }
     }
 }
