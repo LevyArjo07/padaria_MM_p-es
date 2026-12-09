@@ -436,6 +436,8 @@ body{
                                             justify-content: center;
                                             align-items: center;
                                             transition: all .5s ease;
+
+                                            gap: 1rem;
                                             span.sub{
                                                 background-color: var(--dourado);
                                                 display: flex;
@@ -1237,15 +1239,145 @@ body{
 @media (min-width: 800px) {
     body{
         header{
+            nav{
+                box-shadow: 0px 0px 10px var(--marrom);
+                &.nav-bar{
+                    .icon{
+                        p{
+                            display: none;
+                        }
+                    }
+                    .components{
+                        .option{
+                            img{
+                                display: none;
+                            }
+                        }
+                        ul{
+                            flex-direction: row;
+                            padding: 0;
+                            padding-top: clamp(1.9rem, 3vw, 2rem);
+                            top: clamp(-8px, -1vw, -1rem);
+                            right:  clamp(25px, 3vw, 3rem);
 
+                            width: auto;
+                            height: auto;
+                            background-color: transparent;
+
+                            gap: clamp(1rem, 2vw, 2rem);
+                            opacity: 1;
+                            li{
+                                width: 6.5rem;
+                                
+                                padding: 0;
+                                justify-content: center;
+                                img{
+                                    display: none;
+                                }
+                                p{
+                                    font-size: clamp(.8rem, 1vw, 2rem);
+                                    letter-spacing: 1px;
+                                    font-weight: 800;
+                                }
+                                &:hover{
+                                    transform: translateY(-10px);
+                                }
+                            }
+                        }
+                    }
+                }
+                &.local-nav{
+                    display: none;
+                }
+            }
         }
         main{
+            section{
+                &.container-section-home{
+                    margin: 10rem 0 20rem;
+                    .section-home{
+                        width: auto;
+                        height: auto;
+                        .sub-section{
+                            &.text{
+                                padding-right: clamp(23rem, 45vw, 35rem);
+                            }
+        
+                        }
+                    }
+                    .section-home-img{
+                        width: clamp(75rem, 110vw, 100rem);
 
+                        top: clamp(-3rem, -10vw, -20rem);
+                        left: clamp(410px, 65vw , 80rem);
+                        .sub-section.img{
+                            img{
+                                width: 100%;
+                                opacity: .9;
+                                mask-image: none;
+                            }
+                        }
+                    }
+                }
+                &.section-products{
+                    margin-bottom: max(800px);
+                    .sub-section-box{
+                        margin: 25rem 0 0;
+                        gap: 0;
+                        .sub-section-containers{
+                            display: flex;
+                            flex-direction: column;
+
+                           
+                            &.image{
+                                width: auto;
+                                max-width: 1085px;
+
+                                left: auto;
+                                display: flex;
+
+                                text-align: center;
+                                justify-content: start;
+                                align-items: center;
+
+                                margin-bottom: 1rem;
+                                img{
+                                    width: 115%;
+                                }
+                            }
+                            &.text{
+                                width: auto;
+                                top:  clamp(500px, 50vw, 5rem);
+                                left: 0;
+
+                                margin: 0rem -1rem;
+
+                                .sub-section-sub-container{
+                                    .sub-box{
+                                        ul{
+                                            li{
+                                                gap: 1rem;
+                                                p{
+                                                    font-size: 1rem;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
         }
         footer{
 
         }
     }
+}
+
+@media (min-width: 1045px) {
+    
 }
 @keyframes spin{
     from{
