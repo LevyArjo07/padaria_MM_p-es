@@ -413,7 +413,7 @@ body{
                                 color: var(--terra);
                                 text-align: center;
                                 letter-spacing: 2px;
-                                margin: 1rem 0 3rem
+                                margin: 1rem 0 3rem;
                                 }
                                 .sub-box{
                                     ul{
@@ -471,7 +471,7 @@ body{
                                                 text-align: center;
                                                 padding-right: 0;
                                                 color: var(--marrom);
-                                                font-size: 2.5vw;
+                                                font-size: clamp(13px, 2vw ,17px);
                                             }
                                         }
                                     }
@@ -608,7 +608,9 @@ body{
             }
             &.section-about-us{
                 border-radius: 1rem;
-                background-color: var(--dourado);
+
+                background-color: #f4a361;
+
                 box-shadow: 0px 0px 10px rgba(122, 62, 30, 0.553);
                 width: clamp(93vw, 95vw, 50rem);
                 display: flex;
@@ -655,7 +657,7 @@ body{
                                 color: var(--marrom);
 
                                 letter-spacing: 2px;
-                                font-size: 1.1rem;
+                                font-size: 0.9rem;
                                 word-spacing: 2px;
                                 line-height: 1.85rem;
                             }
@@ -707,9 +709,7 @@ body{
                             margin: 1rem;
                             img{
                                 width: 100%;
-                                animation: bolhas 8s ease-in-out infinite alternate;
-                                border: 1px solid #3e1f0f76;
-                                box-shadow: 0px 0px 5px var(--marrom);
+                                animation: bolhas 8s ease-in-out infinite;
                             }
                         }
                     }
@@ -751,6 +751,14 @@ body{
                 padding: 1rem;
                 padding-bottom: 6rem;
                 .sub-section{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 50px;
+
+                    justify-content: center;
+                    align-items: center;
+                    text-align: center;
+
                     h1{
                         margin: 5rem 5rem 1rem;
                         text-align: center;
@@ -791,7 +799,7 @@ body{
                             }
                         }
                         h5{
-                            font-size: 1.3rem;
+                            font-size: 1.2rem;
                             color: var(--bege);
                             letter-spacing: 1px;
                         }
@@ -802,7 +810,7 @@ body{
                             border-bottom: 1px solid #d7b8998f;
                         }
                         button{
-                            width: 37vw;
+                            width: clamp(200px, 40vw, 230px);
                             height: 2.5rem;
                             transition: all 0.5s ease;
                             opacity: 0.7;
@@ -826,21 +834,13 @@ body{
                             }
                             img{
                                 transition: all 0.2s ease;
-                                width: 4vw;
+                                width: clamp(20px, 2vw, 22px);
                             }
                             &:hover{
                                opacity: 1;
                                width: 45vw;
                             }
                         }
-                    }
-                    &.flex{
-                        flex-direction: column;
-                        gap: 50px;
-
-                        justify-content: center;
-                        align-items: center;
-                        text-align: center;
                     }
                 }
             }
@@ -854,8 +854,13 @@ body{
 
         color: var(--creme);
         .sub-section{
-            font-size: 2vw;
+            font-size: clamp(8px, 2vw, 10px);
             padding: 1rem;
+
+            display: flex;
+            flex-direction: row;
+
+            justify-content: center;
             .container{
                 border-left: 1px solid rgba(215, 184, 153, 0.5);
                 border-right: 1px solid rgba(215, 184, 153, 0.5);
@@ -876,17 +881,27 @@ body{
                         font-weight: 200;
 
                         display: flex;
+                        text-align: start;
+                        align-items: center;
+                        justify-content: start;
+
                         flex-direction: row;
                         width: 18vw;
                         gap: 5px;
                         img{
-                            width: 2vw;
-                            height: 2vw;
+                            width: clamp(10px, 2vw, 11px);
+                            height: clamp(10px, 2vw, 11px);
                         }
                     }
                 }
                 &.hidden{
                     display: none;
+                }
+                &.mobile{
+                    display: none;
+                }
+                h4{
+                    letter-spacing: 1px;
                 }
             }
             &.last{
@@ -894,6 +909,7 @@ body{
                 border-top: 1px solid rgba(215, 184, 153, 0.5);
                 text-align: center;
                 font-style: italic;
+                flex-direction: column;
             }
         }
        
@@ -911,8 +927,7 @@ body{
 @media (max-width: 480px) {
     body{
         header{
-            nav{
-                
+            nav{  
                 &.nav-bar{
                     .icon{
                         p{
@@ -937,6 +952,9 @@ body{
                             }
                             li{
                                 padding: 19px 30px;
+                                p{
+                                    font-size: 1rem;
+                                }
                             }
                         }
                     }
@@ -958,7 +976,7 @@ body{
         main{
             section{
                 &.container-section-home{
-                    margin-bottom: 100vw;
+                    margin-bottom: clamp(320px, 100vw, 500px);
                     .section-home{
                         width: 100vw;
                         .sub-section{
@@ -989,10 +1007,27 @@ body{
                     }
                 }
                 &.section-products{
-                   margin-bottom: 120vw;
+                   margin-bottom: 10px;
                     .sub-section-box{
+                        margin: clamp(322px, 20vw, 20rem) 0 0;
                         .sub-section-containers{
+                            &.image{
+                              display: flex;
+                              text-align: center;
+                              flex-direction: column;
+
+                              left: auto;
+                              width: auto;
+                              margin: 5rem 0 0;
+
+                              img{
+                                width: 100%;
+                                transform: scale(1.5);
+                              }
+                            }
                             &.text{
+                                left: clamp(-16px, -5vw, -20px);
+                                top: clamp(300px, 5vw, 400px);
                                 .sub-section-sub-container{
                                     .sub-box{
                                         ul{
@@ -1010,53 +1045,11 @@ body{
                         }
                         &.caroseul{
                             display: none;
-                            top: 150vw;
-                            .sub-section-product-carrosel{
-                                 .product-carrosel-group{
-                                    gap: 5rem;
-                                    animation: spin 55s infinite linear;
-                                    padding-right: 5em;
-                                    .carrosel-card{
-                                        margin: 40vw 0;
-                                        flex: 0 0 20rem;
-                                        height: 23rem;
-                                        padding: 0rem;
-                                        img{
-                                            transition: all 0.5s ease;
-                                            height: 67%;
-                                            margin-top: 0rem;
-                                        }
-                                        .priceText{
-                                            width: 100%;
-                                            height: auto;
-                                            p{
-                                                font-size: 1rem;
-                                                
-                                            }
-                                        }
-                                        &:hover{
-                                       
-                                        .priceText{
-
-                                            height: 115vw;
-                                        }
-                                        p, h5{
-                                            color: var(--creme);
-                                        }
-                                        p.price{
-                                            
-                                            color: var(--creme);
-                                            height: 50px;
-                                        }
-                                    }
-                                    }
-                                 }
-                            }
                         }
                         &.slider{
                             display: block;
                             .content-slider{
-                                margin-top: 250vw;
+                                margin-top: clamp(800px, 250vw ,700px);
                                 height: auto;
                                 width: 100%;
                                 display: flex;
@@ -1071,7 +1064,7 @@ body{
                                 padding: 5rem 0rem;
                                 .carrosel-card{
                                     width: 20rem;
-                                    height: 25rem;
+                                    height: auto;
                                     border-radius: 1rem;
                                     margin: 1rem;
 
@@ -1153,6 +1146,7 @@ body{
                 &.section-about-us{
                     margin-bottom: 15vw;
                     width: 92vw;
+
                     .content-sub-section{
                         .sub-section{
                             &.text{
@@ -1169,9 +1163,9 @@ body{
                                 }
                             }
                             &.image{
-                                transform: scale(1.05);
+                                transform: scale(1.10);
                                 img{
-                                    transform: scale(1.05);
+                                    transform: scale(1.55);
                                 }
                             }
                         }
@@ -1217,9 +1211,6 @@ body{
                         }
                         button{
                             width: 55vw;
-                            p{
-
-                            }
                             img{
                                 width: 5.5vw;
                             }
@@ -1231,7 +1222,7 @@ body{
         }
         footer{
             .sub-section{
-                font-size: clamp(1vw, 1vw, 1vw);
+                font-size: clamp(9px, 1vw, 10px);
             }
         }
     }
@@ -1368,10 +1359,63 @@ body{
                         }
                     }
                 }
+                &.section-about-us{
+                    margin: 1rem auto;
+                    .content-sub-section{
+                        .sub-section{
+                            &.text{
+                                p{
+                                    font-size: 1.1rem;
+                                    line-height: 2.5rem;
+                                }
+                                button{
+                                    width: 17rem;
+                                    height: 50px;
+                                }
+                            }
+                        }
+                    }
+                    .sub-section-slider{
+                        ul{
+                            text-align: center;
+                            justify-content: center;
+                            align-items: center;
+                            li{
+                                width: clamp(10rem, 20vw, 20rem);
+                                p{
+                                    font-size: clamp(17px, 2vw, 19px);
+                                }
+                            }
+                        }
+                    }
+                }
+                &.section-contact{
+                    .sub-section{
+                        .container{
+                            width: clamp(620px, 70vw, 640px);
+                            gap: 20px;
+                            .div-img{
+                                width: clamp(44px, 5vw, 55px);
+                            }
+                            button{
+                                width: 260px;
+                            }
+                        }
+                    }
+                   
+                }
             }
         }
         footer{
-
+            .sub-section{
+                margin-left: 5vw;
+                .container{
+                    padding: 0.5rem;
+                    &.hidden{
+                        display: flex;
+                    }
+                }
+            }
         }
     }
 }
@@ -1388,21 +1432,15 @@ body{
 }
 
 @keyframes bolhas {
-  0% {
-    border-radius: 55% 45% 65% 35% / 40% 50% 50% 60%;
-  }
-  25% {
-    border-radius: 38% 62% 52% 48% / 60% 35% 65% 40%;
+  0%, 100% {
+    border-radius: 12px 48px 12px 48px;
+    transform: rotate(0deg) scale(1);
   }
   50% {
-    border-radius: 64% 36% 42% 58% / 45% 62% 38% 55%;
+    border-radius: 48px 12px 48px 12px;
+    transform: rotate(2deg) scale(1.02);
   }
-  75% {
-    border-radius: 44% 56% 68% 32% / 58% 42% 58% 42%;
-  }
-  100% {
-    border-radius: 55% 45% 65% 35% / 40% 50% 50% 60%;
-  }
+
 }
 
 @keyframes card {
