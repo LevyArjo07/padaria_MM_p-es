@@ -8,6 +8,16 @@
     --bege: #d7b899;
     --terra: #7a3e1e;
 
+     /* Tons complementares */
+    --laranja-intenso: #E58A3A;
+    --caramelo: #C87532;
+    --terracota: #A94F24;
+    --marrom-profundo: #542B17;
+    --creme-quente: #F5E6CF;
+
+    /* Cor de contraste */
+    --azul-marinho: #183B56;
+
     --cor-icone-branco: brightness(0) saturate(100%) invert(96%) sepia(88%) saturate(511%) hue-rotate(296deg) brightness(113%) contrast(94%);
     --cor-icone-branco--hover: brightness(0) saturate(100%) invert(64%) sepia(57%) saturate(457%) hue-rotate(339deg) brightness(100%) contrast(92%);
     --cor-icone-terra: brightness(0) saturate(100%) invert(29%) sepia(12%) saturate(2748%) hue-rotate(336deg) brightness(91%) contrast(95%);
@@ -218,6 +228,7 @@ body{
                         display: flex;
                         flex-direction: column;
                         gap: 30px;
+
                         
                         &.text{
                             padding-right: clamp(7rem, 7rem, 10rem);
@@ -256,7 +267,7 @@ body{
                             flex-direction: row;
 
                             button{
-                                margin-top: 1rem;
+                                margin-top: 2rem;
                                 padding: 1rem;
                                 width: 15rem;
                                 font-weight: 700;
@@ -293,21 +304,27 @@ body{
                 }
                 .section-home-img{
                     position: absolute;
-                    width: 100vw;
-                    max-width: 510px;
+                    width: 93vw;
                     height: 20rem;
                    
 
-                    top: -10px;
-                    left: 40vw;
+                    top: 100px;
+                    left: 10px;
                     .sub-section.img{
                         display: flex;
                         align-items: center;
-                        justify-content: end;
+                        justify-content: center;
+
+                        width: 100%;
+                        height: 100%;
+                        overflow: hidden;
                         img{
-                            width: 80%;
+                            object-fit: cover;
+                            width:100%;
+                            height: 100%;
                             opacity: .7;
-                            mask-image: linear-gradient(to right, black 0%, transparent 99%);
+                            
+                            /*mask-image: linear-gradient(to left, black 0%, transparent 99%);*/
                         }
                     }
                 }
@@ -493,18 +510,20 @@ body{
                             border-radius: 1rem;
                             display: flex;
                             overflow-x: auto;
+                            overflow: hidden;
+                            height: 100%;
                             padding: 1rem;
                             height: auto;
 
-                            
-                            background: linear-gradient(38deg, #7a3e1e, #3e1f0f, #7a3e1e);
+                            /*
+                            background: linear-gradient(38deg, rgba(122, 62, 30, 0.9), rgba(62, 31, 15, 0.9), rgba(122, 62, 30, 0.9));
                             background-size: 600% 600%;
                             -webkit-animation: fundoCarrosel 15s ease infinite;
                             -moz-animation: fundoCarrosel 15s ease infinite;
                             animation: fundoCarrosel 15s ease infinite;
                             
 
-                            box-shadow: 0px 0px 50px var(--terra);
+                            box-shadow: 0px 0px 50px var(--terra);*/
                             &.sub-section-product-carrosel::-webkit-scrollbar{
                                 display: none;
                             }
@@ -512,21 +531,21 @@ body{
                                 display: flex;
                                 align-items: center;
                                 justify-content: center;
+                                align-items: center;
                                 gap: 5rem;
                                 animation: spin 35s infinite linear;
                                 padding-right: 5em;
+
                                 .carrosel-card{
                                     flex: 0 0 20rem;
-                                    height: 25rem;
+                                    height: 30rem;
                                     width: 100%;
                                     padding: 3rem 0rem;
-                                    margin: 4rem 0;
-                                    background-color: var(--dourado);
+                                    background-color: var(--bege);
                                     transition: all 0.5s ease;
-
+                                    margin: 1rem 0 2rem;
                                     
                                     border-radius: 1rem;
-                                    box-shadow: 0px 0px 5px var(--dourado);
                                     font-size: 1rem;
                                     border-radius: 1em;
                                     text-align: center;
@@ -537,41 +556,109 @@ body{
                                     justify-content: center;
                                     align-items: center;
                                     text-align: center;
+
+                                    overflow: hidden;
+                                    border: 3px solid var(--marrom);
+                                    box-shadow: 0px 0px 10px var(--marrom);
                                     img{
                                         width: 100%;
-                                        height: 53.5%;
                                         object-fit: cover;
                                         border-radius: 1rem 1rem 0rem 0;
-                                        margin-top: 3rem;
+                                    }
+                                     .section-image{
+                                        transition: all 0.5s ease;
+                                        width: 20rem;
+                                        height: 15rem;
+                                        border-radius: 1rem;
+
+                                        background-color: var(--marrom);
+                                        box-shadow: 0px 5px 5px rgb(62, 31, 15,0.4);
                                         border-bottom: 1px solid var(--marrom);
+                                        
+
+                                        display: flex;
+                                        justify-content: center;
+                                        align-items: end;
+                                        text-align: center;
+                                        img{
+                                            background-position: center end;
+                                            transition: all 0.5s ease;
+                                            border-radius: 1rem;                                      
+                                            object-fit: cover;
+                                            width: 100%;
+                                            height: 100%;                                           
+                                        }
                                     }
                                     .priceText{
-                                        width: 100%;
-                                        height: auto;
+                                        display: flex;
+                                        flex-direction: column;
+                                        justify-content: center;
+                                        text-align: start;
                                         transition: all 0.5s ease;
+                                        margin: 2rem 1rem;
+
                                         h5{
                                             transition: all 0.5s ease;
-                                            margin: 1rem;
                                             letter-spacing: 1px;
                                             font-size: 1.2rem;
                                             color: var(--marrom);
+                                            padding-left: .5rem;
                                         }
                                         p{
                                             transition: all 0.5s ease;
-                                            padding: 0 1rem;
-                                            text-align: justify;
+                                            text-align: start;
                                             letter-spacing: 1px;
-                                            margin: 2rem .5rem;
+                                            margin: 1rem .5rem;
                                             color: var(--terra);
                                         &.price{
-                                            height: 30px;
-                                            font-size: 1.5rem;
+                                            transition: all 0.5s ease;
+                                            height: auto;
+                                            font-size: 1.2rem;
                                             text-align: left;
                                             justify-content: start;
                                             align-items: start;
                                             font-weight: 800;
-                                            color: var(--marrom);
-                                            margin-bottom: 6rem;
+                                            color: var(--creme);
+
+                                            position: relative;
+                                            width: 9rem;
+                                            background-color: var(--marrom);
+                                            border-radius: .6rem;
+
+                                            display: flex;
+                                            justify-content: center;
+                                            padding: .3rem 1rem;
+                                            overflow: hidden;
+                                                &::before{
+                                                    transition: all 0.5s ease;
+                                                    content: '';
+                                                    position: absolute;
+                                                    top: 50%;
+                                                    left: 50%;
+                                                    width: 200%;
+                                                    aspect-ratio: 1;
+
+                                                    background: conic-gradient(
+                                                        transparent 0deg,
+                                                        transparent 220deg,
+                                                        var(--dourado) 300deg,
+                                                        var(--dourado) 360deg
+                                                    );
+                                                    transform: translate(-50%, -50%) rotate(0);
+                                                    animation: rotate 2s linear infinite;
+                                                }
+                                                &::after{
+                                                    transition: all 0.5s ease;
+                                                    position: absolute;
+                                                    content: "";
+                                                    inset: 1.5px;
+                                                    background-color: #3e1f0f;
+                                                    border-radius: 10px;
+                                                    
+                                                }
+                                        }
+                                        .p-content{
+                                            z-index: 1;
                                         }
                                     }
                                     }
@@ -580,11 +667,13 @@ body{
                                         
                                         box-shadow: 0px 0px 15px var(--marrom);
                                         transform: scale(1.06);
-                                        img{
-                                            border-bottom: 1px solid var(--dourado);
-                                            
-                                            transition: scale(1.1);
+                                        .section-image{
+                                            height: 17rem;
+                                            img{
+                                                transform: scale(1.1);
+                                            }
                                         }
+                                        
                                         .priceText{
 
                                             height: 65vw;
@@ -595,7 +684,6 @@ body{
                                         p.price{
                                             
                                             color: var(--creme);
-                                            height: 50px;
                                         }
                                     }
                                 }
@@ -980,7 +1068,7 @@ body{
                 &.container-section-home{
                     margin-bottom: clamp(320px, 100vw, 500px);
                     .section-home{
-                        width: 100vw;
+                        /*width: 100vw;*/
                         .sub-section{
                             &.text{
                                 padding-right: 3rem;
@@ -1004,16 +1092,30 @@ body{
                         }
                     }
                     .section-home-img{
-                        top: clamp(3vw, 5vw, 7vw);
-                        width: clamp(100vw, 110vw, 120vw);
+                       top: -22px;
+                       left: -16px;
+
+                       width: 110vw;
+                       height: 32rem;
+                       border: 1px solid var(--marrom);
+                       border-bottom: 2px solid var(--marrom);
+                       border-top: 6px solid var(--marrom);
+                       .sub-section.img{
+                        img{
+                            mask-image: linear-gradient(to left, black 1%, transparent 60%);
+                           animation: andarSuave 20s ease-in-out infinite;
+                        }
+                       }
                     }
                 }
                 &.section-products{
                    margin-bottom: 10px;
                    width: 100%;
+
                     .sub-section-box{
                         margin: clamp(322px, 20vw, 20rem) 0 0;
                         .sub-section-containers{
+                            
                             z-index: 1;
                             &.image{
                               display: flex;
@@ -1032,7 +1134,14 @@ body{
                             &.text{
                                 left: clamp(-16px, -5vw, -20px);
                                 top: clamp(300px, 5vw, 400px);
+                                
                                 .sub-section-sub-container{
+                                    border-bottom: 3px solid rgba(62, 31, 15, 0.4);
+                                    box-shadow: 0 5px 5px rgba(62, 31, 15, 0.4);
+                                    border-radius: 2rem;
+                                    padding-bottom: 3rem;
+                                    margin: 1rem -2rem 3rem;
+
                                     .sub-box{
                                         ul{
                                             li{
@@ -1051,37 +1160,39 @@ body{
                             display: none;
                         }
                         &.slider{
+                            h2{
+                                position: absolute;
+                                top: 63rem;
+                                letter-spacing: 2px;
+                                color: var(--marrom);
+                                
+                            }
                             display: block;
                             .content-slider{
                                 margin-top: clamp(800px, 250vw ,700px);
                                 height: auto;
-                                width: 100%;
+                                width: max-content;
                                 display: flex;
-                                flex-wrap: wrap;
+                                flex-wrap: nowrap;
 
                                 text-align: center;
-                                justify-content: center;
+                                justify-content: flex-start;
                                 align-items: center;
 
-                                gap: 10vw;
-                                padding: 10rem 0rem;
+                                gap: 5vw;
+                                padding: 17rem 0rem 8rem;
 
-                                background: linear-gradient(38deg, #5a260b, #602a0f, #71300f);
-                                background-size: 600% 600%;
-                                -webkit-animation: fundoCarrosel 15s ease infinite;
-                                -moz-animation: fundoCarrosel 15s ease infinite;
-                                animation: fundoCarrosel 15s ease infinite;
-                                transform: scale(1.03);
+                                animation: mobileSliderVaiEVem 28s ease-in-out infinite alternate;
+                                will-change: transform;
 
-                                width: calc(100% + 2rem);
-                                margin-left: -1rem;
-
-                                -webkit-mask-image: linear-gradient( to bottom, black 97%, transparent 100% );
-                                mask-image: linear-gradient( to bottom, black 99%, transparent 100% );
+                                
                                 .carrosel-card{
+                                    flex: 0 0 clamp(16rem, 69vw, 20rem);
                                     width: clamp(16rem, 69vw, 20rem);
                                     height: 27rem;
                                     border-radius: 1rem;
+                                    box-shadow: 0px 0px 8px rgba(62, 31, 15, 0.7);
+                                    border: 1px solid #3e1f0f;
                                     margin: 1rem;
 
                                     transition: all 0.5s ease;
@@ -1100,7 +1211,7 @@ body{
                                     .section-image{
                                         transition: all 0.5s ease;
                                         width: 100%;
-                                        height: 100%;
+                                        height: 15rem;
                                         background-color: var(--marrom);
                                         box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.443);
                                         border-radius: 1rem;
@@ -1127,8 +1238,11 @@ body{
 
                                         display: flex;
                                         flex-direction: column;
-                                        gap: 10px;
+                                        align-items: start;
+                                        justify-content: center;
+                                        gap: .5rem;
                                         height: 100%;
+                                        
                                          h5{
                                             letter-spacing: 2px;
                                             font-size: 1.2rem;                                         
@@ -1176,7 +1290,7 @@ body{
                                                 &::after{
                                                     position: absolute;
                                                     content: "";
-                                                    inset: 3px;
+                                                    inset: 1.5px;
                                                     background-color: #3e1f0f;
                                                     border-radius: 10px;
                                                     
@@ -1190,8 +1304,12 @@ body{
                                 &:hover{
                                     transform: translateY(5px) scale(1.1);
                                     height: 29rem;    
-                                    .section-image{
+                                    border: 1px solid #183B56;
 
+                                    background-color: #dac6b0;
+                                    .section-image{
+                                        background-color: #183B56;
+                                        
                                         img{
                                             height: 100%;
                                             width: 100%;
@@ -1539,4 +1657,32 @@ body{
     0%{
         transform: translate(-50%, -50%) rotate(360deg);
     }
+}
+
+@keyframes mobileSliderVaiEVem {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(calc(100vw - 100%));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sub-section-box.slider .content-slider {
+        animation: none;
+        transform: none;
+    }
+}
+
+@keyframes andarSuave {
+  0%, 50%, 100% {
+    transform: translate(0px, 0px) scale(1.1); /* Centro */
+  }
+  25% {
+    transform: translate(30px, 0px) scale(1.1); /* Direita */
+  }
+  75% {
+    transform: translate(-30px, 0px) scale(1.1); /* Esquerda */
+  }
 }
