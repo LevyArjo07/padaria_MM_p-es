@@ -4,18 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="components/icon/var01.jfif" type="image/x-icon">
+    <link rel="shortcut icon" href="components/icon/var02.png" type="image/x-icon">
     <title>MM Panificadora</title>
 </head>
 <body>
     <div class="overlay">
 
     </div>
+    <div class="poster">
+        <video width="300px" autoplay loop muted playsinline>
+            <source src="components/icon/Panificadora_MM_logo_animada.webm" type="video/webm">
+            Seu navegador não suporta a reprodução de vídeo.
+        </video>
+    </div>
     <header>
         <nav class="nav-bar">
             <section class="icon">
                 <img src="components/icon/var01-semfundo-removebg-preview.png" width="64px" alt="Panificadora MM">
-                <p>Panificadora MM</p>
+                <p>Panificadora<span> MM</span></p>
             </section>
             <section class="components">
                 <div class="option">
@@ -81,7 +87,9 @@
                     ENTRE EM CONTATO
                 </button>
                 <button>
-                    <p>SAIBA MAIS</p> <img src="components/icon/right.png" alt="Seta">
+                    <a href="#section-about-us-link">
+                        <p>SAIBA MAIS</p> <img src="components/icon/right.png" alt="Seta">
+                    </a>
                 </button>
                </div>
             </section>
@@ -91,6 +99,47 @@
                 </div>
             </section>
         </section>
+        <article>
+            <h2>NOSSOS BOLOS</h2>
+            <div class="container-cards">
+                <div class="card-bolo one on">
+                    <div class="section-image">
+                        <img src="components/image/mole.png" alt="img-exemplo">
+                    </div>
+                    <div class="section-text">
+                        <h3>BOLO MOLE</h3>
+                        <p>Cremoso, úmido e cheio de sabor, com uma textura delicada que derrete na boca. Uma delícia da tradicional culinária caseira.</p>
+                        <small>
+                        <div class="small-content">R$ 20,00</div>
+                        </small>
+                    </div>
+                </div>
+               <div class="card-bolo two">
+                    <div class="section-image">
+                        <img src="components/image/fofo.png" alt="img-exemplo">
+                    </div>
+                    <div class="section-text">
+                        <h3>BOLO FOFO</h3>
+                        <p>Leve, macio e aerado, com aquele sabor caseiro irresistível. Perfeito para acompanhar um cafezinho.</p>
+                        <small>
+                        <div class="small-content">R$ 20,00</div>
+                        </small>
+                    </div>
+                </div>
+                <div class="card-bolo three">
+                    <div class="section-image">
+                        <img src="components/image/chocolate.png" alt="img-exemplo">
+                    </div>
+                    <div class="section-text">
+                        <h3>BOLO DE CHOCOLATE</h3>
+                        <p>Macio, fofinho e com um sabor intenso de chocolate. Uma delícia irresistível, perfeita para adoçar qualquer momento do dia.</p>
+                        <small>
+                        <div class="small-content">R$ 30,00</div>
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </article>
         <section class="section-products">
             <div class="sub-section-box">
                 <div class="sub-section-containers image">
@@ -544,14 +593,14 @@
             <div class="content-sub-section">
                 <div class="sub-section text">
                 <p>A Panificadora MM nasceu em 2008, com o propósito de oferecer produtos de qualidade e proporcionar momentos especiais por meio de seus pães, bolos e outras delícias. Ao longo dos anos, construiu sua história buscando atender cada cliente com dedicação, carinho e compromisso.</p>
-                <p>Localizada na Estrada do Picão, nº 1160, ao lado das caixas d'água da Cagece, a Panificadora MM faz parte do cotidiano da região, sendo um espaço onde qualidade e bom atendimento caminham juntos. Sua localização facilita o acesso de moradores e visitantes que procuram produtos fresquinhos para o dia a dia.</p>
-                <p>Mais do que uma padaria, a Panificadora MM busca proporcionar uma experiência agradável a cada visita, valorizando o sabor, a tradição e a proximidade com seus clientes. Nosso compromisso é continuar fazendo parte da rotina das pessoas, oferecendo sempre produtos preparados com cuidado e dedicação.</p>
+                <span class="ver-mais">
+                    <p>Localizada na Estrada do Picão, nº 1160, ao lado das caixas d'água da Cagece, a Panificadora MM faz parte do cotidiano da região, sendo um espaço onde qualidade e bom atendimento caminham juntos. Sua localização facilita o acesso de moradores e visitantes que procuram produtos fresquinhos para o dia a dia.</p>
+                    <p>Mais do que uma padaria, a Panificadora MM busca proporcionar uma experiência agradável a cada visita, valorizando o sabor, a tradição e a proximidade com seus clientes. Nosso compromisso é continuar fazendo parte da rotina das pessoas, oferecendo sempre produtos preparados com cuidado e dedicação.</p>
+                </span>
 
-                <button>
-                    <a href="">
-                        <p>SAIBA MAIS</p>
+                <button class="btn-ver-mais">
+                        <p>VER MAIS</p>
                         <img src="components/icon/right-dourado.png" alt="Seta">
-                    </a>
                 </button>
                 </div>
                 <div class="sub-section image">
@@ -560,7 +609,7 @@
             </div>
 
         </section>
-        <section class="section-about-us">
+        <section class="section-about-us" id="section-about-us-link">
             <div class="sub-section-slider">
                 <ul>
                     <li style="border-left: none;">
