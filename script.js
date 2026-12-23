@@ -51,3 +51,15 @@ btnVerMais.addEventListener('click', () => {
         btnContent.textContent = 'VER MAIS';
     }
 });
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) =>{
+         if (entry.isIntersecting) { //Se ele estiver sendo observado...
+            entry.target.classList.add('show'); //Adiciona .show ao elemento.
+        }
+    });
+});
+
+document.querySelectorAll('.obj').forEach((element) => {
+    observer.observe(element);
+});
