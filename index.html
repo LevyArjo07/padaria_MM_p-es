@@ -11,7 +11,7 @@
     <div class="overlay">
 
     </div>
-    <div class="poster">
+    <div class="poster obj">
         <video width="300px" autoplay loop muted playsinline>
             <source src="components/icon/Panificadora_MM_logo_animada.webm" type="video/webm">
             Seu navegador não suporta a reprodução de vídeo.
@@ -30,28 +30,34 @@
                 </div>
                 <ul>
                     <li>
-                        <p>INICIO</p>
-                        <img src="components/icon/home (2).png" alt="Inicio">
+                        <a href="#section-home">
+                            <p>INICIO</p>
+                            <img src="components/icon/home (2).png" alt="Inicio">
+                        </a>
                     </li>
                     <li>
-                        <p>PRODUTOS</p>
-                        <img src="components/icon/package.png" alt="Produto">
+                        <a href="#section-products">
+                            <p>PRODUTOS</p>
+                            <img src="components/icon/package.png" alt="Produto">
+                        </a>
                     </li>
                     <li>
-                        <p>SOBRE NÓS</p>
-                        <img src="components/icon/group.png" alt="Sobre Nós">
+                        <a href="#section-about-us">
+                            <p>SOBRE NÓS</p>
+                            <img src="components/icon/group.png" alt="Sobre Nós">
+                        </a>
                     </li>
                     <li>
-                        <p>DIFERENCIAIS</p>
-                        <img src="components/icon/arrows.png" alt="Diferenciais">
+                        <a href="https://maps.app.goo.gl/SuzTCyVdNr3gcmus8" target="_blank">
+                            <p>LOCALIZAÇÃO</p>
+                            <img src="components/icon/black-placeholder-variant.png" alt="Localização">
+                        </a>
                     </li>
                     <li>
-                        <p>LOCALIZAÇÃO</p>
-                        <img src="components/icon/black-placeholder-variant.png" alt="Localização">
-                    </li>
-                    <li>
-                        <p>CONTATO</p>
-                        <img src="components/icon/telephone-handle-silhouette.png" alt="Contato">
+                        <a href="https://wa.me/5585992300501" target="_blank">
+                            <p>CONTATO</p>
+                            <img src="components/icon/telephone-handle-silhouette.png" alt="Contato">
+                        </a>
                     </li>
                 </ul>
             </section>
@@ -184,268 +190,342 @@
                 <h2>Produtos</h2>
                 <div class="sub-section-product-carrosel">
                     <div class="product-carrosel-group">
-                <!-- PÃO CARIOCA -->
-                <div class="carrosel-card">
-                    <div class="section-image">
-                        <img src="components/image/cari-mesa.jpeg" alt="Pão carioca">
-                    </div>
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/cari-mesa.jpeg" alt="Pão carioca">
+                                </div>
 
-                    <div class="priceText">
-                        <h5>Pão Carioca</h5>
-                        <p>Pão macio, leve e fresquinho, perfeito para acompanhar seu café da manhã.</p>
-                        <p class="price"><span class="p-content">R$ 0,50</span></p>
-                    </div>
-                </div>
+                                <div class="priceText">
+                                    <h5>Pão Carioca</h5>
+                                    <p>Pão macio, leve e fresquinho, perfeito para acompanhar seu café da manhã.</p>
+                                    <p class="price"><span class="p-content">R$ 0,50</span></p>
+                                </div>
+                            </div>
 
-                        <!-- PÃO SOVADO -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/sova-mesa.jpeg" alt="Pão salvado">
-                </div>
+                                    <!-- PÃO SOVADO -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/sova-mesa.jpeg" alt="Pão salvado">
+                                </div>
 
-                <div class="priceText">
-                    <h5>Pão Sovado</h5>
-                    <p>Uma opção saborosa e nutritiva, com textura especial para suas refeições.</p>
-                    <p class="price"><span class="p-content">R$ 0,50</span></p>
-                </div>
-            </div>
+                                <div class="priceText">
+                                    <h5>Pão Sovado</h5>
+                                    <p>Uma opção saborosa e nutritiva, com textura especial para suas refeições.</p>
+                                    <p class="price"><span class="p-content">R$ 0,50</span></p>
+                                </div>
+                            </div>
 
-            <!-- MISTO -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/mist-mesa.jpeg" alt="Salgado misto">
-                </div>
+                            <!-- MISTO -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/mist-mesa.jpeg" alt="Salgado misto">
+                                </div>
 
-                <div class="priceText">
-                    <h5>Salgado Misto</h5>
-                    <p>Uma deliciosa combinação de presunto e queijo, com massa macia e sabor irresistível.</p>
-                    <p class="price"><span class="p-content">R$ 4,00</span></p>
-                </div>
-            </div>
+                                <div class="priceText">
+                                    <h5>Salgado Misto</h5>
+                                    <p>Uma deliciosa combinação de presunto e queijo, com massa macia e sabor irresistível.</p>
+                                    <p class="price"><span class="p-content">R$ 4,00</span></p>
+                                </div>
+                            </div>
 
-            <!-- ENROLADINHO -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/sals-mesa.jpeg" alt="Salgado enroladinho">
-                </div>
+                            <!-- ENROLADINHO FORMA -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/enro-mesa.jpeg" alt="Salgado misto">
+                                </div>
 
-                <div class="priceText">
-                    <h5>Enroladinho</h5>
-                    <p>Massa fofinha com salsinha envolvendo um recheio delicioso, ideal para qualquer hora do dia.</p>
-                    <p class="price"><span class="p-content">R$ 4,00</span></p>
-                </div>
-            </div>
+                                <div class="priceText">
+                                    <h5>Enroladinho Forma</h5>
+                                    <p>Um delicioso enroladinho de forma, com textura macia e sabor caseiro que conquista a cada mordida.</p>
+                                    <p class="price"><span class="p-content">R$ 4,00</span></p>
+                                </div>
+                            </div>
+                        
+                            <!-- QUEIJO -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/quei-mesa.jpeg" alt="Salgado de queijo">
+                                </div>
 
-            <!-- QUEIJO -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/quei-mesa.jpeg" alt="Salgado de queijo">
-                </div>
+                                <div class="priceText">
+                                    <h5>Salgado Queijo</h5>
+                                    <p>Preparado com uma massa douradinha e recheio cremoso de queijo.</p>
+                                    <p class="price"><span class="p-content">R$ 4,00</span></p>
+                                </div>
+                            </div>
 
-                <div class="priceText">
-                    <h5>Salgado Queijo</h5>
-                    <p>Preparado com uma massa douradinha e recheio cremoso de queijo.</p>
-                    <p class="price"><span class="p-content">R$ 4,00</span></p>
-                </div>
-            </div>
+                            <!-- CALABRESA -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/cala-mesa.jpeg" alt="Salgado de calabresa">
+                                </div>
 
-            <!-- CALABRESA -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/cala-mesa.jpeg" alt="Salgado de calabresa">
-                </div>
+                                <div class="priceText">
+                                    <h5>Salgado Calabresa</h5>
+                                    <p>Um delicioso salgado em formato de mini pizza, recheado com calabresa e muito sabor.</p>
+                                    <p class="price"><span class="p-content">R$ 4,00</span></p>
+                                </div>
+                            </div>
 
-                <div class="priceText">
-                    <h5>Salgado Calabresa</h5>
-                    <p>Um delicioso salgado em formato de mini pizza, recheado com calabresa e muito sabor.</p>
-                    <p class="price"><span class="p-content">R$ 4,00</span></p>
-                </div>
-            </div>
+                            <!-- ENROLADINHO -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/sals-mesa.jpeg" alt="Salgado enroladinho">
+                                </div>
 
-            <!-- MARIA MALUCA -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/maria-mesa.jpeg" alt="Maria Maluca">
-                </div>
+                                <div class="priceText">
+                                    <h5>Enroladinho</h5>
+                                    <p>Massa fofinha com salsinha envolvendo um recheio delicioso, ideal para qualquer hora do dia.</p>
+                                    <p class="price"><span class="p-content">R$ 4,00</span></p>
+                                </div>
+                            </div>
 
-                <div class="priceText">
-                    <h5>Maria Maluca</h5>
-                    <p>Um doce tradicional, cheio de sabor e com aquela textura irresistível que conquista na primeira mordida.</p>
-                    <p class="price"><span class="p-content">R$ 1,75</span></p>
-                </div>
-            </div>
+                            <!-- COXINHAS -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/coxi-mesa.jpeg" alt="Coxinhas">
+                                </div>
 
-            <!-- COXINHAS -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/coxi-mesa.jpeg" alt="Coxinhas">
-                </div>
+                                <div class="priceText">
+                                    <h5>Coxinhas</h5>
+                                    <p>Massa macia, recheio saboroso e aquela casquinha dourada que conquista qualquer um.</p>
+                                    <p class="price"><span class="p-content">R$ 4,00</span></p>
+                                </div>
+                            </div>
 
-                <div class="priceText">
-                    <h5>Coxinhas</h5>
-                    <p>Massa macia, recheio saboroso e aquela casquinha dourada que conquista qualquer um.</p>
-                    <p class="price"><span class="p-content">R$ 4,00</span></p>
-                </div>
-            </div>
+                            <!-- MARIA MALUCA -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/maria-mesa.jpeg" alt="Maria Maluca">
+                                </div>
 
-            <!-- BOLO DE CENOURA -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/ceno-mesa.jpeg" alt="Bolo de cenoura">
-                </div>
+                                <div class="priceText">
+                                    <h5>Maria Maluca</h5>
+                                    <p>Um doce tradicional, cheio de sabor e com aquela textura irresistível que conquista na primeira mordida.</p>
+                                    <p class="price"><span class="p-content">R$ 1,75</span></p>
+                                </div>
+                            </div>
 
-                <div class="priceText">
-                    <h5>Fatia Bolo Cenoura</h5>
-                    <p>Bolo macio e fofinho, com o sabor irresistível da cenoura, perfeito para acompanhar um cafezinho.</p>
-                    <p class="price"><span class="p-content">R$ 3,50</span></p>
-                </div>
-            </div>
+                            <!-- BOLO DE CENOURA -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/ceno-mesa.jpeg" alt="Bolo de cenoura">
+                                </div>
 
-             <!-- BOLO MOLE -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/mole-mesa.jpeg" alt="Bolo Mole">
-                </div>
+                                <div class="priceText">
+                                    <h5>Fatia Bolo Cenoura</h5>
+                                    <p>Bolo macio e fofinho, com o sabor irresistível da cenoura, perfeito para acompanhar um cafezinho.</p>
+                                    <p class="price"><span class="p-content">R$ 3,50</span></p>
+                                </div>
+                            </div>
 
-                <div class="priceText">
-                    <h5>Fatia Bolo Mole</h5>
-                    <p>Tradicional e cremoso, com uma textura úmida e sabor caseiro que traz aquele gostinho de infância.</p>
-                    <p class="price"><span class="p-content">R$ 3,50</span></p>
-                </div>
-            </div>
+                            <!-- BOLO MOLE -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/fatia-mole.jpeg" alt="Bolo Mole">
+                                </div>
 
+                                <div class="priceText">
+                                    <h5>Fatia Bolo Mole</h5>
+                                    <p>Tradicional e cremoso, com uma textura úmida e sabor caseiro que traz aquele gostinho de infância.</p>
+                                    <p class="price"><span class="p-content">R$ 3,50</span></p>
+                                </div>
+                            </div>
+
+                            <!-- BOLO FOFO -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/fatia-fofo.jpeg" alt="Bolo Mole">
+                                </div>
+
+                                <div class="priceText">
+                                    <h5>Fatia Bolo Fofo</h5>
+                                    <p>Uma fatia de bolo fofo, com massa leve e macia, ideal para acompanhar seu café da tarde.</p>
+                                    <p class="price"><span class="p-content">R$ 3,50</span></p>
+                                </div>
+                            </div>
+
+                            <!-- BOLO FOFO -->
+                            <div class="carrosel-card">
+                                <div class="section-image">
+                                    <img src="components/image/fatia-chocolate.jpeg" alt="Bolo Mole">
+                                </div>
+
+                                <div class="priceText">
+                                    <h5>Fatia Chocolate</h5>
+                                    <p>Uma fatia de bolo de chocolate fofinho, com sabor intenso e irresistível para adoçar seu dia.</p>
+                                    <p class="price"><span class="p-content">R$ 4,00</span></p>
+                                </div>
+                            </div>
                     </div>
                     <div aria-hidden class="product-carrosel-group">
-                <!-- PÃO CARIOCA -->
-                <div class="carrosel-card">
-                    <div class="section-image">
-                        <img src="components/image/cari-mesa.jpeg" alt="Pão carioca">
-                    </div>
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/cari-mesa.jpeg" alt="Pão carioca">
+                            </div>
 
-                    <div class="priceText">
-                        <h5>Pão Carioca</h5>
-                        <p>Pão macio, leve e fresquinho, perfeito para acompanhar seu café da manhã.</p>
-                        <p class="price"><span class="p-content">R$ 0,50</span></p>
-                    </div>
-                </div>
+                            <div class="priceText">
+                                <h5>Pão Carioca</h5>
+                                <p>Pão macio, leve e fresquinho, perfeito para acompanhar seu café da manhã.</p>
+                                <p class="price"><span class="p-content">R$ 0,50</span></p>
+                            </div>
+                        </div>
 
                         <!-- PÃO SOVADO -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/sova-mesa.jpeg" alt="Pão salvado">
-                </div>
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/sova-mesa.jpeg" alt="Pão salvado">
+                            </div>
 
-                <div class="priceText">
-                    <h5>Pão Sovado</h5>
-                    <p>Uma opção saborosa e nutritiva, com textura especial para suas refeições.</p>
-                    <p class="price"><span class="p-content">R$ 0,50</span></p>
-                </div>
-            </div>
+                            <div class="priceText">
+                                <h5>Pão Sovado</h5>
+                                <p>Uma opção saborosa e nutritiva, com textura especial para suas refeições.</p>
+                                <p class="price"><span class="p-content">R$ 0,50</span></p>
+                            </div>
+                        </div>
 
-            <!-- MISTO -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/mist-mesa.jpeg" alt="Salgado misto">
-                </div>
+                        <!-- MISTO -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/mist-mesa.jpeg" alt="Salgado misto">
+                            </div>
 
-                <div class="priceText">
-                    <h5>Misto</h5>
-                    <p>Uma deliciosa combinação de presunto e queijo, com massa macia e sabor irresistível.</p>
-                    <p class="price"><span class="p-content">R$ 4,00</span></p>
-                </div>
-            </div>
+                            <div class="priceText">
+                                <h5>Salgado Misto</h5>
+                                <p>Uma deliciosa combinação de presunto e queijo, com massa macia e sabor irresistível.</p>
+                                <p class="price"><span class="p-content">R$ 4,00</span></p>
+                            </div>
+                        </div>
 
-            <!-- ENROLADINHO -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/sals-mesa.jpeg" alt="Salgado enroladinho">
-                </div>
+                        <!-- ENROLADINHO FORMA -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/enro-mesa.jpeg" alt="Salgado misto">
+                            </div>
 
-                <div class="priceText">
-                    <h5>Enroladinho</h5>
-                    <p>Massa fofinha com salsinha envolvendo um recheio delicioso, ideal para qualquer hora do dia.</p>
-                    <p class="price"><span class="p-content">R$ 4,00</span></p>
-                </div>
-            </div>
+                            <div class="priceText">
+                                <h5>Enroladinho Forma</h5>
+                                <p>Um delicioso enroladinho de forma, com textura macia e sabor caseiro que conquista a cada mordida.</p>
+                                <p class="price"><span class="p-content">R$ 4,00</span></p>
+                            </div>
+                        </div>
+            
+                        <!-- QUEIJO -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/quei-mesa.jpeg" alt="Salgado de queijo">
+                            </div>
 
-            <!-- QUEIJO -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/quei-mesa.jpeg" alt="Salgado de queijo">
-                </div>
+                            <div class="priceText">
+                                <h5>Salgado Queijo</h5>
+                                <p>Preparado com uma massa douradinha e recheio cremoso de queijo.</p>
+                                <p class="price"><span class="p-content">R$ 4,00</span></p>
+                            </div>
+                        </div>
 
-                <div class="priceText">
-                    <h5>Queijo</h5>
-                    <p>Preparado com uma massa douradinha e recheio cremoso de queijo.</p>
-                    <p class="price"><span class="p-content">R$ 4,00</span></p>
-                </div>
-            </div>
+                        <!-- CALABRESA -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/cala-mesa.jpeg" alt="Salgado de calabresa">
+                            </div>
 
-            <!-- CALABRESA -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/cala-mesa.jpeg" alt="Salgado de calabresa">
-                </div>
+                            <div class="priceText">
+                                <h5>Salgado Calabresa</h5>
+                                <p>Um delicioso salgado em formato de mini pizza, recheado com calabresa e muito sabor.</p>
+                                <p class="price"><span class="p-content">R$ 4,00</span></p>
+                            </div>
+                        </div>
 
-                <div class="priceText">
-                    <h5>Calabresa</h5>
-                    <p>Um delicioso salgado em formato de mini pizza, recheado com calabresa e muito sabor.</p>
-                    <p class="price"><span class="p-content">R$ 4,00</span></p>
-                </div>
-            </div>
+                        <!-- ENROLADINHO -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/sals-mesa.jpeg" alt="Salgado enroladinho">
+                            </div>
 
-            <!-- MARIA MALUCA -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/maria-mesa.jpeg" alt="Maria Maluca">
-                </div>
+                            <div class="priceText">
+                                <h5>Enroladinho</h5>
+                                <p>Massa fofinha com salsinha envolvendo um recheio delicioso, ideal para qualquer hora do dia.</p>
+                                <p class="price"><span class="p-content">R$ 4,00</span></p>
+                            </div>
+                        </div>
 
-                <div class="priceText">
-                    <h5>Maria Maluca</h5>
-                    <p>Um doce tradicional, cheio de sabor e com aquela textura irresistível que conquista na primeira mordida.</p>
-                    <p class="price"><span class="p-content">R$ 1,75</span></p>
-                </div>
-            </div>
+                        <!-- COXINHAS -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/coxi-mesa.jpeg" alt="Coxinhas">
+                            </div>
 
-            <!-- COXINHAS -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/coxi-mesa.jpeg" alt="Coxinhas">
-                </div>
+                            <div class="priceText">
+                                <h5>Coxinhas</h5>
+                                <p>Massa macia, recheio saboroso e aquela casquinha dourada que conquista qualquer um.</p>
+                                <p class="price"><span class="p-content">R$ 4,00</span></p>
+                            </div>
+                        </div>
 
-                <div class="priceText">
-                    <h5>Coxinhas</h5>
-                    <p>Massa macia, recheio saboroso e aquela casquinha dourada que conquista qualquer um.</p>
-                    <p class="price"><span class="p-content">R$ 4,00</span></p>
-                </div>
-            </div>
+                        <!-- MARIA MALUCA -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/maria-mesa.jpeg" alt="Maria Maluca">
+                            </div>
 
-            <!-- BOLO DE CENOURA -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/ceno-mesa.jpeg" alt="Bolo de cenoura">
-                </div>
+                            <div class="priceText">
+                                <h5>Maria Maluca</h5>
+                                <p>Um doce tradicional, cheio de sabor e com aquela textura irresistível que conquista na primeira mordida.</p>
+                                <p class="price"><span class="p-content">R$ 1,75</span></p>
+                            </div>
+                        </div>
 
-                <div class="priceText">
-                    <h5>Bolo de Cenoura</h5>
-                    <p>Bolo macio e fofinho, com o sabor irresistível da cenoura, perfeito para acompanhar um cafezinho.</p>
-                    <p class="price"><span class="p-content">R$ 3,50</span></p>
-                </div>
-            </div>
+                        <!-- BOLO DE CENOURA -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/ceno-mesa.jpeg" alt="Bolo de cenoura">
+                            </div>
 
-             <!-- BOLO MOLE -->
-            <div class="carrosel-card">
-                <div class="section-image">
-                    <img src="components/image/mole-mesa.jpeg" alt="Bolo Mole">
-                </div>
+                            <div class="priceText">
+                                <h5>Fatia Bolo Cenoura</h5>
+                                <p>Bolo macio e fofinho, com o sabor irresistível da cenoura, perfeito para acompanhar um cafezinho.</p>
+                                <p class="price"><span class="p-content">R$ 3,50</span></p>
+                            </div>
+                        </div>
 
-                <div class="priceText">
-                    <h5>Bolo Mole</h5>
-                    <p>Tradicional e cremoso, com uma textura úmida e sabor caseiro que traz aquele gostinho de infância.</p>
-                    <p class="price"><span class="p-content">R$ 3,50</span></p>
-                </div>
-            </div>
+                        <!-- BOLO MOLE -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/fatia-mole.jpeg" alt="Bolo Mole">
+                            </div>
 
+                            <div class="priceText">
+                                <h5>Fatia Bolo Mole</h5>
+                                <p>Tradicional e cremoso, com uma textura úmida e sabor caseiro que traz aquele gostinho de infância.</p>
+                                <p class="price"><span class="p-content">R$ 3,50</span></p>
+                            </div>
+                        </div>
+
+                        <!-- BOLO FOFO -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/fatia-fofo.jpeg" alt="Bolo Mole">
+                            </div>
+
+                            <div class="priceText">
+                                <h5>Fatia Bolo Fofo</h5>
+                                <p>Uma fatia de bolo fofo, com massa leve e macia, ideal para acompanhar seu café da tarde.</p>
+                                <p class="price"><span class="p-content">R$ 3,50</span></p>
+                            </div>
+                        </div>
+
+                        <!-- BOLO FOFO -->
+                        <div class="carrosel-card">
+                            <div class="section-image">
+                                <img src="components/image/fatia-chocolate.jpeg" alt="Bolo Mole">
+                            </div>
+
+                            <div class="priceText">
+                                <h5>Fatia Chocolate</h5>
+                                <p>Uma fatia de bolo de chocolate fofinho, com sabor intenso e irresistível para adoçar seu dia.</p>
+                                <p class="price"><span class="p-content">R$ 4,00</span></p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -491,19 +571,19 @@
                 </div>
             </div>
 
-            <!-- ENROLADINHO -->
+             <!-- ENROLADINHO FORMA -->
             <div class="carrosel-card">
                 <div class="section-image">
-                    <img src="components/image/sals-mesa.jpeg" alt="Salgado enroladinho">
+                    <img src="components/image/enro-mesa.jpeg" alt="Salgado misto">
                 </div>
 
                 <div class="priceText">
-                    <h5>Enroladinho</h5>
-                    <p>Massa fofinha com salsinha envolvendo um recheio delicioso, ideal para qualquer hora do dia.</p>
+                    <h5>Enroladinho Forma</h5>
+                    <p>Um delicioso enroladinho de forma, com textura macia e sabor caseiro que conquista a cada mordida.</p>
                     <p class="price"><span class="p-content">R$ 4,00</span></p>
                 </div>
             </div>
-
+            
             <!-- QUEIJO -->
             <div class="carrosel-card">
                 <div class="section-image">
@@ -530,16 +610,16 @@
                 </div>
             </div>
 
-            <!-- MARIA MALUCA -->
+            <!-- ENROLADINHO -->
             <div class="carrosel-card">
                 <div class="section-image">
-                    <img src="components/image/maria-mesa.jpeg" alt="Maria Maluca">
+                    <img src="components/image/sals-mesa.jpeg" alt="Salgado enroladinho">
                 </div>
 
                 <div class="priceText">
-                    <h5>Maria Maluca</h5>
-                    <p>Um doce tradicional, cheio de sabor e com aquela textura irresistível que conquista na primeira mordida.</p>
-                    <p class="price"><span class="p-content">R$ 1,75</span></p>
+                    <h5>Enroladinho</h5>
+                    <p>Massa fofinha com salsinha envolvendo um recheio delicioso, ideal para qualquer hora do dia.</p>
+                    <p class="price"><span class="p-content">R$ 4,00</span></p>
                 </div>
             </div>
 
@@ -553,6 +633,19 @@
                     <h5>Coxinhas</h5>
                     <p>Massa macia, recheio saboroso e aquela casquinha dourada que conquista qualquer um.</p>
                     <p class="price"><span class="p-content">R$ 4,00</span></p>
+                </div>
+            </div>
+
+            <!-- MARIA MALUCA -->
+            <div class="carrosel-card">
+                <div class="section-image">
+                    <img src="components/image/maria-mesa.jpeg" alt="Maria Maluca">
+                </div>
+
+                <div class="priceText">
+                    <h5>Maria Maluca</h5>
+                    <p>Um doce tradicional, cheio de sabor e com aquela textura irresistível que conquista na primeira mordida.</p>
+                    <p class="price"><span class="p-content">R$ 1,75</span></p>
                 </div>
             </div>
 
@@ -572,13 +665,39 @@
              <!-- BOLO MOLE -->
             <div class="carrosel-card">
                 <div class="section-image">
-                    <img src="components/image/mole-mesa.jpeg" alt="Bolo Mole">
+                    <img src="components/image/fatia-mole.jpeg" alt="Bolo Mole">
                 </div>
 
                 <div class="priceText">
                     <h5>Fatia Bolo Mole</h5>
                     <p>Tradicional e cremoso, com uma textura úmida e sabor caseiro que traz aquele gostinho de infância.</p>
                     <p class="price"><span class="p-content">R$ 3,50</span></p>
+                </div>
+            </div>
+
+             <!-- BOLO FOFO -->
+            <div class="carrosel-card">
+                <div class="section-image">
+                    <img src="components/image/fatia-fofo.jpeg" alt="Bolo Mole">
+                </div>
+
+                <div class="priceText">
+                    <h5>Fatia Bolo Fofo</h5>
+                    <p>Uma fatia de bolo fofo, com massa leve e macia, ideal para acompanhar seu café da tarde.</p>
+                    <p class="price"><span class="p-content">R$ 3,50</span></p>
+                </div>
+            </div>
+
+             <!-- BOLO FOFO -->
+            <div class="carrosel-card">
+                <div class="section-image">
+                    <img src="components/image/fatia-chocolate.jpeg" alt="Bolo Mole">
+                </div>
+
+                <div class="priceText">
+                    <h5>Fatia Chocolate</h5>
+                    <p>Uma fatia de bolo de chocolate fofinho, com sabor intenso e irresistível para adoçar seu dia.</p>
+                    <p class="price"><span class="p-content">R$ 4,00</span></p>
                 </div>
             </div>
 
@@ -647,7 +766,7 @@
                     <div class="div-img">
                         <img src="components/icon/telephone-handle-silhouette.png" alt="Telefone-Whatsapp">
                     </div>
-                    <h5>(85) 99274-0353</h5>
+                    <h5>(85) 99230-0501</h5>
                     <p>Fale diretamente conosco pelo WhatsApp! Estamos disponíveis para tirar suas dúvidas e atender suas solicitações de forma rápida e prática.</p>
                     <button>
                         <a href="https://wa.me/5585992300501" target="_blank"><p>ENTRE EM CONTATO</p> <img src="components/icon/right.png" alt="Seta"></a>
@@ -657,7 +776,7 @@
                     <div class="div-img">
                         <img src="components/icon/email.png" alt="email">
                     </div>
-                    <h5>contato@panificadoramm.com</h5>
+                    <h5>levyararujo12170707@gmail.com</h5>
                     <p>Tem alguma dúvida, sugestão ou deseja compartilhar sua opinião? Envie uma mensagem para nosso e-mail. Será um prazer receber seu contato!</p>
                     <button>
                         <a href="mailto:email@levyararujo12170707.com.br" target="_blank"><p>ENTRE EM CONTATO</p> <img src="components/icon/right.png" alt="Seta"></a>
@@ -703,7 +822,7 @@
                 <ul>
                     <li>Telefone: (85) 99230-0501</li>
                     <li>WhatsApp: (85) 99230-0501</li>
-                    <li>E-mail: contato@panificadoramm.com</li>
+                    <li>E-mail: levyararujo12170707@gmail.com</li>
                     <li>Endereço: Estrada do Picão 1160, Aquiraz - CE</li>
                 </ul>
             </div>
@@ -728,12 +847,6 @@
                         <a href="https://wa.me/5585992300501" target="_blank">
                             <img src="components/icon/whatsapp.png" alt="Whatsapp">
                             <p>WhatsApp</p>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#">
-                            <img src="components/icon/facebook.png" alt="Facebook">
-                            <p>Facebook</p>
                         </a>
                     </li>
                 </ul>
